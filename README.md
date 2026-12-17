@@ -10,7 +10,7 @@ I'm a data analyst who thinks like a business owner. Having worked hands-on in b
 
 ## Featured Projects
 - **Nova Microfinance Bank Loan Portfolio:** an Excel dashboard on loan repayment, showing ₦1.70B expected repayments and about ₦1.38B realistically collectable after 19% bad debt.
-- **Brightwave Logistics Insider Risk Investigation:** a team SQL project in MySQL on data access and phishing response.
+- [**Golden Bites Marketing Performance Dashboard:**](https://github.com/ngukorifeoma/golden-bites-marketing-performance) a Power BI case study, where a biscuit brand's ₦476M ad spend was losing money. It found ₦79M of losses hidden by strong channels and recommended moving budget to higher-return channels and younger audiences.
 
 ## Tools
 Excel · SQL · Power BI · Python · Jupyter Notebook · Google Sheets · GitHub
